@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartShop - Online Product Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100">
+
+    <!-- Navbar -->
+    <nav class="bg-blue-700 text-white sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center p-4">
+            <div class="text-xl font-bold">🛒 SmartShop</div>
+            <ul class="flex space-x-6">
+                <li class="nav-item active">Home</li>
+                <li class="nav-item">Products</li>
+                <li class="nav-item">Reviews</li>
+                <li class="nav-item">Contact</li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Sliding Banner -->
+    <div id="banner" class="container mx-auto mt-6">
+        <!-- JavaScript will populate images here -->
+        <div class="relative w-full h-48 bg-blue-200 flex justify-center items-center">Sliding Banner Placeholder</div>
+    </div>
+
+    <!-- Product Section -->
+    <section id="products" class="container mx-auto mt-8">
+        <h2 class="text-2xl font-semibold mb-4">Products</h2>
+        <div id="product-list" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Product cards will be generated here via JavaScript -->
+        </div>
+    </section>
+
+    <!-- Shopping Cart System -->
+    <section id="cart" class="container mx-auto mt-8">
+        <h2 class="text-2xl font-semibold mb-4">Shopping Cart</h2>
+        <div id="cart-items" class="bg-white p-4 rounded shadow">
+            <!-- Cart items will be shown here dynamically -->
+        </div>
+        <div id="cart-summary" class="mt-4">
+            <!-- Subtotal, delivery, shipping, coupon, total -->
+        </div>
+    </section>
+
+    <!-- Review Section -->
+    <section id="reviews" class="container mx-auto mt-8">
+        <h2 class="text-2xl font-semibold mb-4">Customer Reviews</h2>
+        <div id="review-carousel" class="bg-white p-4 rounded shadow">
+            
+        </div>
+    </section>
+
+    <!-- User Balance System -->
+    <section id="balance" class="container mx-auto mt-8">
+        <h2 class="text-2xl font-semibold mb-4">User Balance</h2>
+        <div id="balance-info" class="bg-white p-4 rounded shadow flex items-center">
+            <span class="font-bold">Balance:</span>
+            <span id="balance-amount" class="ml-2">1000 BDT</span>
+            <button id="add-money" class="ml-4 px-2 py-1 bg-green-500 text-white rounded">Add Money</button>
+        </div>
+    </section>
+
+    <!-- Additional Mandatory Section Placeholder -->
+    <section id="extra" class="container mx-auto mt-8">
+        <h2 class="text-2xl font-semibold mb-4">Extra Features</h2>
+        <div id="extra-feature-list">
+            <!-- Product filter/sort/wishlist/compare/dark mode, etc. -->
+        </div>
+    </section>
+
+    <!-- Bonus Features: Contact & About -->
+    <section id="contact" class="container mx-auto mt-8">
+        <h2 class="text-2xl font-semibold mb-4">Contact Us</h2>
+        <form id="contact-form" class="bg-white p-4 rounded shadow">
+            <input type="text" class="w-full mb-2 p-2" placeholder="Name" required />
+            <input type="email" class="w-full mb-2 p-2" placeholder="Email" required />
+            <textarea class="w-full mb-2 p-2" placeholder="Message" required></textarea>
+            <button type="submit" class="px-4 py-2 bg-blue-700 text-white rounded">Send</button>
+        </form>
+        <div id="thank-you-message" class="hidden mt-4 text-green-700">Thank you for contacting us!</div>
+    </section>
+
+    <section id="about" class="container mx-auto mt-8">
+        <h2 class="text-2xl font-semibold mb-4">About SmartShop</h2>
+        <p class="bg-white p-4 rounded shadow">SmartShop is a demo e-commerce platform built for educational purposes.</p>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-blue-900 text-white mt-12 py-6">
+        <div class="container mx-auto flex justify-between">
+            <span>&copy; 2025 SmartShop. All rights reserved.</span>
+            <div>
+                <a href="#home" class="px-2">Home</a>
+                <a href="#products" class="px-2">Products</a>
+                <a href="#reviews" class="px-2">Reviews</a>
+                <a href="#contact" class="px-2">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
